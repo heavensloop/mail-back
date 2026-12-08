@@ -1,0 +1,31 @@
+{
+  "name": "email-backup-restore",
+  "description": "Backs up IMAP mailboxes (e.g. SiteGround) to local .eml files and restores them later.",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "email-backup": "src/cli.ts"
+  },
+  "scripts": {
+    "start": "node src/cli.ts",
+    "backup": "node src/cli.ts backup",
+    "restore": "node src/cli.ts restore",
+    "accounts": "node src/cli.ts accounts",
+    "decrypt": "node src/cli.ts decrypt",
+    "test": "node --test 'tests/**/*.test.ts'",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.9.0",
+    "commander": "^15.1.0",
+    "imapflow": "^2.12.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "^7.0.2"
+  }
+}

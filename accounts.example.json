@@ -1,0 +1,10 @@
+[
+    {
+        "email": "info@example.com",
+        "host": "mail.example.com",
+        "port": 993,
+        "secure": true,
+        "username": "info@example.com",
+        "encrypt": true
+    }
+]

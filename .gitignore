@@ -1,0 +1,7 @@
+node_modules/
+# Your accounts and your mail: never commit these.
+accounts.json
+backups/
+exports/
+.DS_Store
+.idea/
